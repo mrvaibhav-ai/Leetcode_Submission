@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0046-permutations) |
+| [0073-set-matrix-zeroes](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0073-set-matrix-zeroes) |
 | [0228-summary-ranges](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0228-summary-ranges) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0073-set-matrix-zeroes) |
 | [0387-first-unique-character-in-a-string](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0500-keyboard-row](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0500-keyboard-row) |
 | [0575-distribute-candies](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0575-distribute-candies) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0073-set-matrix-zeroes) |
 | [0463-island-perimeter](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0661-image-smoother) |
