@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2540-minimum-common-value](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2540-minimum-common-value) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1763-longest-nice-substring](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1763-longest-nice-substring) |
+| [2295-replace-elements-in-an-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2540-minimum-common-value) |
 | [2747-count-zero-request-servers](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2747-count-zero-request-servers) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2073-time-needed-to-buy-tickets) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
