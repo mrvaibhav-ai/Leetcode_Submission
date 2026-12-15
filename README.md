@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1882-process-tasks-using-servers](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Depth-First Search
 |  |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1267-count-servers-that-communicate) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/3665-twisted-mirror-path-count) |
