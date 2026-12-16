@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1668-maximum-repeating-substring](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1668-maximum-repeating-substring) |
 | [1763-longest-nice-substring](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1763-longest-nice-substring) |
 | [1844-replace-all-digits-with-characters](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -583,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/0796-rotate-string) |
+| [1668-maximum-repeating-substring](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1668-maximum-repeating-substring) |
 | [2301-match-substring-after-replacement](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
@@ -644,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1668-maximum-repeating-substring](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/1668-maximum-repeating-substring) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mrvaibhav-ai/Leetcode_Submission/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
